@@ -1,8 +1,8 @@
 name: Daily content idea
- description: Normalized idea intake for the content agents
- title: "[CONTENT] "
- labels: ["agent-task", "content-idea"]
- body:
+description: Normalized idea intake for the content agents
+title: "[CONTENT] "
+labels: ["agent-task", "content-idea"]
+body:
   - type: markdown
     attributes:
       value: |
