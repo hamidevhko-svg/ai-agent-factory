@@ -1,25 +1,24 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/hamidevhko-svg/ai-agent-factory/content-intelligence/idea.schema.json",
   "title": "Daily Content Idea",
   "type": "object",
   "additionalProperties": false,
-  "required": ["source_message_id", "source_date", "original_idea", "status"],
+  "required": ["source_id", "source_date", "original_idea", "platforms", "status"],
   "properties": {
-    "source_message_id": {"type": "string", "minLength": 1},
-    "source_date": {"type": "string", "format": "date-time"},
-    "sender": {"type": "string", "format": "email"},
-    "email_subject": {"type": "string"},
+    "source_id": {"type": "string", "minLength": 1},
+    "source_date": {"type": "string"},
+    "source_link": {"type": "string"},
     "original_idea": {"type": "string", "minLength": 1},
     "normalized_title": {"type": "string"},
     "content_angle": {"type": "string"},
     "target_audience": {"type": "string"},
-    "format": {"enum": ["reel", "carousel", "story", "caption", "article", "unknown"]},
+    "platforms": {"type": "array", "items": {"enum": ["website", "linkedin", "x"]}},
+    "format": {"type": "string"},
     "hook": {"type": "string"},
-    "key_points": {"type": "array", "items": {"type": "string"}},
-    "call_to_action": {"type": "string"},
+    "outline": {"type": "array", "items": {"type": "string"}},
+    "required_outputs": {"type": "array", "items": {"type": "string"}},
     "fact_check_notes": {"type": "array", "items": {"type": "string"}},
     "recommended_agent": {"type": "string"},
-    "status": {"enum": ["NEW", "QUEUED", "IN_PROGRESS", "BLOCKED", "DONE"]}
+    "status": {"enum": ["NEW", "QUEUED", "IN_PROGRESS", "NEEDS_FACT_CHECK", "READY_FOR_REVIEW", "BLOCKED", "DONE", "HOLD"]}
   }
 }
