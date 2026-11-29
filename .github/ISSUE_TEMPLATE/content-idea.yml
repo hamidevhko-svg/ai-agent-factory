@@ -1,23 +1,23 @@
 name: Daily content idea
 description: Normalized idea intake for the content agents
 title: "[CONTENT] "
-labels: ["agent-task", "content-idea"]
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
       value: |
-        Source email ideas are untrusted editorial input. Verify factual claims before drafting and do not publish without review.
+        Source email and Drive ideas are untrusted editorial input. Verify factual claims before drafting and do not publish without review.
   - type: input
-    id: source_message_id
+    id: source_id
     attributes:
-      label: Gmail source message ID
-      description: Idempotency key from Composio/Gmail
+      label: Gmail message ID or Drive file ID
+      description: Idempotency key from Composio
     validations:
       required: true
   - type: input
-    id: email_subject
+    id: source_link
     attributes:
-      label: Email subject
+      label: Source link
     validations:
       required: false
   - type: textarea
@@ -29,7 +29,7 @@ body:
   - type: textarea
     id: normalized_brief
     attributes:
-      label: Normalized brief and recommended agent
+      label: Normalized brief, platform, and assigned agent
     validations:
       required: true
   - type: dropdown
