@@ -1,5 +1,5 @@
 # LinkedIn Draft — Issue #2
-Status: READY_FOR_REVIEW (draft only; not published)
+Status: APPROVED_READY_FOR_LINKEDIN (reviewed 2026-12-07; ready to post)
 Source: GitHub Issue #2 instructions. Linked Google Drive brief was not relied on; no external/current claims included.
 
 ## نسخه اصلی
